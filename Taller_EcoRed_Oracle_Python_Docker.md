@@ -222,6 +222,14 @@ Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa 
 
 ### Paso 4.1. Instalar las dependencias
 
+<img width="589" height="321" alt="image" src="https://github.com/user-attachments/assets/5876c945-1ad9-43fc-a522-56356698cf83" />
+
+<img width="589" height="411" alt="image" src="https://github.com/user-attachments/assets/98fc1193-07eb-4e01-8f29-1dde94f4763a" />
+
+
+// Instalación de dependencias
+
+
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
