@@ -161,6 +161,8 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 ## Fase 2. Clonar el código fuente
 
 ### Paso 2.1. Clonar el repositorio
+<img width="1575" height="759" alt="image" src="https://github.com/user-attachments/assets/7f2b629c-1018-424c-859f-0ee517ff459a" />
+// Creación de repositorio y clonación 
 
 En PowerShell (terminal de VS Code), una vez publicado por el docente:
 
