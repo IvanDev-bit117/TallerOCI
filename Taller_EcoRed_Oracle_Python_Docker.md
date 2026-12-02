@@ -191,11 +191,18 @@ ecored-oracle/
 
 ## Fase 3. Configurar la conexión a Oracle
 
+<img width="589" height="219" alt="image" src="https://github.com/user-attachments/assets/252c1ea9-1104-4be3-ac8e-bb90e2199971" />
+// Importe DSN de orcacle al archivo .env
+
+
 ### Paso 3.1. Obtener la cadena de conexión
 
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
 
 ### Paso 3.2. Crear el archivo de variables de entorno
+<img width="589" height="119" alt="image" src="https://github.com/user-attachments/assets/71991886-412e-485e-86b8-dc716289eebf" />
+//Carge de imagen
+
 
 ```powershell
 Copy-Item .env.example .env
