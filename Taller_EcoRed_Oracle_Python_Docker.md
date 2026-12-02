@@ -251,6 +251,11 @@ Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las cr
 
 ### Paso 4.3. Registrar una empresa
 
+<img width="589" height="361" alt="image" src="https://github.com/user-attachments/assets/e6bcefcb-250e-499b-b450-5d6912b9dc2e" />
+
+//Registro de empresa exitosamente
+
+
 Abre http://localhost:5000, utiliza el acceso simulado y registra:
 
 | Campo | Valor |
@@ -263,6 +268,10 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 Pulsa **Guardar empresa**.
 
 ### Paso 4.4. Registrar un material
+
+<img width="1600" height="772" alt="image" src="https://github.com/user-attachments/assets/b0ee0124-8ade-41f5-b98f-2598e487e660" />
+// Registro de material
+
 
 En Materiales registra:
 
@@ -277,6 +286,14 @@ En Materiales registra:
 Pulsa **Guardar publicación**.
 
 ### Paso 4.5. Verificar la información en Oracle
+
+<img width="589" height="544" alt="image" src="https://github.com/user-attachments/assets/b7bad0b7-b64a-4eb4-a35e-390f16636eef" />
+
+<img width="589" height="572" alt="image" src="https://github.com/user-attachments/assets/a4fd1710-ff91-4716-9ad3-a6aedae02339" />
+
+
+//Verificacion de informacion de OCI
+
 
 En Database Actions, ingresa con ECORED y ejecuta:
 
@@ -298,6 +315,10 @@ Detén el backend con `Ctrl+C`.
 ## Fase 5. Construir y ejecutar el contenedor Docker
 
 ### Paso 5.1. Crear el Dockerfile
+
+<img width="472" height="190" alt="image" src="https://github.com/user-attachments/assets/d6a7f9d0-fcb8-46c0-99d4-f62c0860eb9a" />
+
+//Creacion de carpeta Docker
 
 En la carpeta principal crea un archivo `Dockerfile` sin extensión:
 
@@ -327,6 +348,10 @@ En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
 ### Paso 5.3. Ejecutar el contenedor
 
+
+<img width="1242" height="388" alt="image" src="https://github.com/user-attachments/assets/73ef4def-bfe9-4e6c-aa09-1437889bac08" />
+//Comandos ejecutados 
+
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
 ```
@@ -335,9 +360,14 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 
 ### Paso 5.4. Probar la aplicación
 
+<img width="589" height="327" alt="image" src="https://github.com/user-attachments/assets/2528eba4-432f-4e75-b047-2a790cc60a13" />
+//Comprobamos la APP 
+
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
 
 ### Paso 5.5. Comprobar la persistencia de los datos
+<img width="589" height="326" alt="image" src="https://github.com/user-attachments/assets/828c9bf6-7ca6-4c63-b7d5-f40373b61ed1" />
+//Dar de baja al container mediante comandos
 
 ```powershell
 docker stop ecored-container
